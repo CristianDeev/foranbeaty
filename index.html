@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FORAN BEAUTY — Maquillaje de Autor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="cursor" id="cursor"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#">FORAN <span>BEAUTY</span></a>
+    <button class="nav-bag" id="bagBtn" type="button">Bolsa (0)</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">    
+    <div class="hero-visual hero-image">
+      <img src="img/logo.jpeg" alt="FORAN BEAUTY" loading="eager" />
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <main id="products-section">
+    <div class="section-header">
+      <span class="section-eyebrow">Nuestros Productos</span>
+      <h2 class="section-title">Rituales de <em>belleza</em></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <section class="products">
+      <div class="grid" id="productsGrid"></div>
+    </section>
+  </main>
+
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials-grid" id="testimonialsGrid"></div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <h2 class="newsletter-title">
+      Únete al círculo<br>
+      <em style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--blue-400)">FORAN BEAUTY</em>
+    </h2>
+    <p class="newsletter-sub">Acceso anticipado a lanzamientos, rituales exclusivos y un 10% de bienvenida</p>
+
+    <form class="newsletter-form" onsubmit="return false;">
+      <input class="newsletter-input" type="email" placeholder="tu@email.com" />
+      <button class="newsletter-submit" type="submit" id="newsletterBtn">Suscribirse</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-logo">FORAN BEAUTY</div>
+      <div class="footer-tagline">Maquillaje de autor · Desde 2018</div>
+    </div>
+    <div class="footer-copy">© 2026 FORAN BEAUTY<br>Todos los derechos reservados</div>
+  </footer>
+
+  <!-- BAG DRAWER -->
+  <aside class="bag" id="bag">
+    <div class="bag-backdrop" id="bagBackdrop"></div>
+
+    <div class="bag-panel" role="dialog" aria-modal="true" aria-label="Bolsa de compras">
+      <div class="bag-header">
+        <div class="bag-title">Tu Bolsa</div>
+        <button class="bag-close" id="bagClose" type="button">✕</button>
+      </div>
+
+      <div class="bag-body" id="bagItems"></div>
+
+      <div class="bag-footer">
+        <div class="bag-total">
+          <span>Total</span>
+          <strong id="bagTotal">$0</strong>
+        </div>
+        <button class="btn-primary" type="button" id="bagCheckout">
+          <span>Finalizar</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✦</span>
+    <span id="toastMsg">Producto agregado</span>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
