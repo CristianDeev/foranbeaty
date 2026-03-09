@@ -1,36 +1,35 @@
 // ─── DATA ───────────────────────────────────────────────────────────
 const products = [
-  { id: 1,  brand: "Aqua Beauty", name: "Fijadores", price: 16000, badge: null, desc: "Fijación duradera para tu look.", img: "img/fijador.webp", swatches:["#0A1B3A"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:50 },
-  { id: 2,  brand: "Aqua Beauty", name: "Agua de rosas", price: 16000, badge: null, desc: "Refresca e hidrata la piel.", img: "img/agua_rosas.webp", swatches:["#5B8DFF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:40 },
-  { id: 3,  brand: "Aqua Beauty", name: "Gloss cherry color", price: 13000, badge: null, desc: "Brillo cherry cómodo y bonito.", img: "img/gloss_cherry.webp", swatches:["#2F6DE0"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:35 },
-  { id: 4,  brand: "Aqua Beauty", name: "Corrector Aura", price: 21000, badge: null, desc: "Cobertura suave y natural.", img: "img/corrector_aura.webp", swatches:["#F6F8FC"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:60 },
-  { id: 5,  brand: "Aqua Beauty", name: "Duo rubor crema y polvo Toy", price: 16000, badge: null, desc: "Rubor en crema + polvo.", img: "img/rubor_toy.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:45 },
-  { id: 6,  brand: "Aqua Beauty", name: "Rubor cat lips and cheeks", price: 16000, badge: null, desc: "Para mejillas y labios.", img: "img/rubor_cat.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:38 },
-  { id: 7,  brand: "Aqua Beauty", name: "Gloss cotton candy", price: 15000, badge: null, desc: "Gloss dulce y brillante.", img: "img/gloss_cotton.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:32 },
-  { id: 8,  brand: "Aqua Beauty", name: "Borlas", price: 6000, badge: null, desc: "Aplicación suave y uniforme.", img: "img/brolas.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:20 },
-  { id: 9,  brand: "Aqua Beauty", name: "Gloss Aura", price: 21000, badge: null, desc: "Brillo premium tipo aura.", img: "img/gloss_aura.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:28 },
-  { id: 10, brand: "Aqua Beauty", name: "Rubor vergüenza", price: 20000, badge: null, desc: "Rubor rosado elegante.", img: "img/rubor_verguenza.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:30 },
-  { id: 11, brand: "Aqua Beauty", name: "Polvo translucido", price: 20000, badge: null, desc: "Sellado ligero sin peso.", img: "img/polvo_translucido.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:55 },
-  { id: 12, brand: "Aqua Beauty", name: "Esponja panda", price: 11000, badge: null, desc: "Difuminado perfecto.", img: "img/esponja_panda.webp", swatches:["#070B14"], palette:["#070B14","#F6F8FC","#2F6DE0"], rating:5, reviews:44 },
-  { id: 13, brand: "Aqua Beauty", name: "Papelitos antigrasa", price: 10000, badge: null, desc: "Controla brillo en segundos.", img: "img/papelitos_antigrasa.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:25 },
-  { id: 14, brand: "Aqua Beauty", name: "Delineador de labios", price: 7000, badge: null, desc: "Definición precisa.", img: "img/delineador_labios.webp", swatches:["#070B14"], palette:["#070B14","#F6F8FC","#2F6DE0"], rating:5, reviews:41 },
-  { id: 15, brand: "Aqua Beauty", name: "Brocha doble P220", price: 15000, badge: null, desc: "Brocha doble uso.", img: "img/brochas_individuales.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
-  { id: 16, brand: "Aqua Beauty", name: "Brocha polvo P101", price: 15000, badge: null, desc: "Para polvo suelto o compacto.", img: "img/brochas_individuales.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
-  { id: 17, brand: "Aqua Beauty", name: "Kit de cejas bakery", price: 16000, badge: null, desc: "Cejas definidas y naturales.", img: "img/kit_cejas.webp", swatches:["#0A1B3A"], palette:["#0A1B3A","#F6F8FC","#2F6DE0"], rating:5, reviews:22 },
-  { id: 18, brand: "Aqua Beauty", name: "Hidratante sin color", price: 9000, badge: null, desc: "Hidratación diaria.", img: "img/hidratante_sin_color.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:19 },
-  { id: 19, brand: "Aqua Beauty", name: "Kit labios furia", price: 25000, badge: null, desc: "Combo labial completo.", img: "img/kit_furia.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:27 },
-  { id: 20, brand: "Aqua Beauty", name: "Pestañina vaquera", price: 16000, badge: null, desc: "Pestañas con volumen.", img: "img/pestañina_vaquera.webp", swatches:["#070B14"], palette:["#070B14","#2F6DE0","#F6F8FC"], rating:5, reviews:34 },
-  { id: 21, brand: "Aqua Beauty", name: "Sombras chocolate", price: 16000, badge: null, desc: "Tonos cálidos tipo chocolate.", img: "img/brozer_stamp.webp", swatches:["#0C2A5A"], palette:["#0C2A5A","#F6F8FC","#2F6DE0"], rating:5, reviews:26 },
-  { id: 22, brand: "Aqua Beauty", name: "Ilumiador cosmos", price: 25000, badge: null, desc: "Iluminación intensa.", img: "img/iluminador_cosmos.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#2F6DE0","#F6F8FC"], rating:5, reviews:33 },
-  { id: 23, brand: "Aqua Beauty", name: "Bronzer stamp", price: 20000, badge: null, desc: "Bronceado natural.", img: "img/brozer_stamp.webp", swatches:["#123A7A"], palette:["#123A7A","#F6F8FC","#0A1B3A"], rating:5, reviews:21 },
-  { id: 24, brand: "Aqua Beauty", name: "Trio cupcake", price: 16000, badge: null, desc: "Trío para look completo.", img: "img/trio_cupcake.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:17 },
-  { id: 25, brand: "Aqua Beauty", name: "Corrector Rebel", price: 11000, badge: null, desc: "Corrector práctico.", img: "img/corrector_rebel.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:24 },
-  { id: 26, brand: "Aqua Beauty", name: "Rubor mia", price: 26000, badge: null, desc: "Rubor premium.", img: "img/rubor_mia.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:20 },
-  { id: 27, brand: "Aqua Beauty", name: "Rubor Beverly hills", price: 15000, badge: null, desc: "Rubor clásico.", img: "img/rubor_dona.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:16 },
-  { id: 28, brand: "Aqua Beauty", name: "Rubor stamp", price: 20000, badge: null, desc: "Rubor con sello.", img: "img/rubor_stamp.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
-  { id: 29, brand: "Aqua Beauty", name: "Rubor eclipse", price: 12000, badge: null, desc: "Rubor suave.", img: "img/rubor_eclipse.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:14 },
-  { id: 30, brand: "Aqua Beauty", name: "Rubor dona", price: 12000, badge: null, desc: "Rubor tipo dona.", img: "img/rubor_dona.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:14 },
-  { id: 31, brand: "Aqua Beauty", name: "Vitamina C", price: 20000, badge: null, desc: "Cuidado e iluminación.", img: "img/corrector_hidratante.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:23 },
+  { id: 1,  brand: "Foran Beauty", name: "Fijadores", price: 16000, badge: null, desc: "Fijación duradera para tu look.", img: "img/fijador.webp", swatches:["#0A1B3A"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:50 },
+  { id: 2,  brand: "Foran Beauty", name: "Agua de rosas", price: 16000, badge: null, desc: "Refresca e hidrata la piel.", img: "img/agua_rosas.webp", swatches:["#5B8DFF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:40 },
+  { id: 3,  brand: "Foran Beauty", name: "Gloss cherry color", price: 13000, badge: null, desc: "Brillo cherry cómodo y bonito.", img: "img/gloss_cherry.webp", swatches:["#2F6DE0"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:35 },
+  { id: 4,  brand: "Foran Beauty", name: "Corrector Aura", price: 21000, badge: null, desc: "Cobertura suave y natural.", img: "img/corrector_aura.webp", swatches:["#F6F8FC"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:60 },
+  { id: 5,  brand: "Foran Beauty", name: "Duo rubor crema y polvo Toy", price: 16000, badge: null, desc: "Rubor en crema + polvo.", img: "img/rubor_toy.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:45 },
+  { id: 6,  brand: "Foran Beauty", name: "Rubor cat lips and cheeks", price: 16000, badge: null, desc: "Para mejillas y labios.", img: "img/rubor_cat.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:38 },
+  { id: 7,  brand: "Foran Beauty", name: "Gloss cotton candy", price: 15000, badge: null, desc: "Gloss dulce y brillante.", img: "img/gloss_cotton.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:32 },
+  { id: 8,  brand: "Foran Beauty", name: "Borlas", price: 6000, badge: null, desc: "Aplicación suave y uniforme.", img: "img/brolas.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:20 },
+  { id: 9,  brand: "Foran Beauty", name: "Gloss Aura", price: 21000, badge: null, desc: "Brillo premium tipo aura.", img: "img/gloss_aura.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:28 },
+  { id: 10, brand: "Foran Beauty", name: "Rubor vergüenza", price: 20000, badge: null, desc: "Rubor rosado elegante.", img: "img/rubor_verguenza.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:30 },
+  { id: 11, brand: "Foran Beauty", name: "Polvo translucido", price: 20000, badge: null, desc: "Sellado ligero sin peso.", img: "img/polvo_translucido.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:55 },
+  { id: 12, brand: "Foran Beauty", name: "Esponja panda", price: 11000, badge: null, desc: "Difuminado perfecto.", img: "img/esponja_panda.webp", swatches:["#070B14"], palette:["#070B14","#F6F8FC","#2F6DE0"], rating:5, reviews:44 },
+  { id: 13, brand: "Foran Beauty", name: "Papelitos antigrasa", price: 10000, badge: null, desc: "Controla brillo en segundos.", img: "img/papelitos_antigrasa.webp", swatches:["#F6F8FC"], palette:["#F6F8FC","#E9EEF6","#5B8DFF"], rating:5, reviews:25 },
+  { id: 14, brand: "Foran Beauty", name: "Delineador de labios", price: 7000, badge: null, desc: "Definición precisa.", img: "img/delineador_labios.webp", swatches:["#070B14"], palette:["#070B14","#F6F8FC","#2F6DE0"], rating:5, reviews:41 },
+  { id: 15, brand: "Foran Beauty", name: "Brocha doble P220", price: 15000, badge: null, desc: "Brocha doble uso.", img: "img/brochas_individuales.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
+  { id: 16, brand: "Foran Beauty", name: "Brocha polvo P101", price: 15000, badge: null, desc: "Para polvo suelto o compacto.", img: "img/brochas_individuales.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
+  { id: 17, brand: "Foran Beauty", name: "Kit de cejas bakery", price: 16000, badge: null, desc: "Cejas definidas y naturales.", img: "img/kit_cejas.webp", swatches:["#0A1B3A"], palette:["#0A1B3A","#F6F8FC","#2F6DE0"], rating:5, reviews:22 },
+  { id: 19, brand: "Foran Beauty", name: "Kit labios furia", price: 25000, badge: null, desc: "Combo labial completo.", img: "img/kit_furia.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:27 },
+  { id: 20, brand: "Foran Beauty", name: "Pestañina vaquera", price: 16000, badge: null, desc: "Pestañas con volumen.", img: "img/pestañina_vaquera.webp", swatches:["#070B14"], palette:["#070B14","#2F6DE0","#F6F8FC"], rating:5, reviews:34 },
+  { id: 21, brand: "Foran Beauty", name: "Sombras chocolate", price: 16000, badge: null, desc: "Tonos cálidos tipo chocolate.", img: "img/sombras_chocolate.webp", swatches:["#0C2A5A"], palette:["#0C2A5A","#F6F8FC","#2F6DE0"], rating:5, reviews:26 },
+  { id: 22, brand: "Foran Beauty", name: "Ilumiador cosmos", price: 25000, badge: null, desc: "Iluminación intensa.", img: "img/iluminador_cosmos.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#2F6DE0","#F6F8FC"], rating:5, reviews:33 },
+  { id: 23, brand: "Foran Beauty", name: "Bronzer stamp", price: 20000, badge: null, desc: "Bronceado natural.", img: "img/brozer_stamp.webp", swatches:["#123A7A"], palette:["#123A7A","#F6F8FC","#0A1B3A"], rating:5, reviews:21 },
+  { id: 24, brand: "Foran Beauty", name: "Trio cupcake", price: 16000, badge: null, desc: "Trío para look completo.", img: "img/trio_cupcake.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:17 },
+  { id: 25, brand: "Foran Beauty", name: "Corrector Rebel", price: 11000, badge: null, desc: "Corrector práctico.", img: "img/corrector_rebel.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:24 },
+  { id: 26, brand: "Foran Beauty", name: "Rubor mia", price: 26000, badge: null, desc: "Rubor premium.", img: "img/rubor_mia.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:20 },
+  { id: 27, brand: "Foran Beauty", name: "Rubor Beverly hills", price: 15000, badge: null, desc: "Rubor clásico.", img: "img/beverly_hills.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:16 },
+  { id: 28, brand: "Foran Beauty", name: "Rubor stamp", price: 20000, badge: null, desc: "Rubor con sello.", img: "img/rubor_stamp.webp", swatches:["#2F6DE0"], palette:["#2F6DE0","#F6F8FC","#0A1B3A"], rating:5, reviews:18 },
+  { id: 29, brand: "Foran Beauty", name: "Rubor eclipse", price: 12000, badge: null, desc: "Rubor suave.", img: "img/rubor_eclipse.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:14 },
+  { id: 30, brand: "Foran Beauty", name: "Rubor dona", price: 12000, badge: null, desc: "Rubor tipo dona.", img: "img/rubor_dona.webp", swatches:["#5B8DFF"], palette:["#5B8DFF","#F6F8FC","#0A1B3A"], rating:5, reviews:14 },
+  { id: 31, brand: "Foran Beauty", name: "Vitamina C", price: 20000, badge: null, desc: "Cuidado e iluminación.", img: "img/vitamina_c.webp", swatches:["#5ED7FF"], palette:["#5ED7FF","#F6F8FC","#2F6DE0"], rating:5, reviews:23 },
 ];
 
 // ─── CURSOR ──────────────────────────────────────────────────────────
@@ -57,14 +56,11 @@ function animateCursor() {
 }
 animateCursor();
 
-// ─── TICKER ──────────────────────────────────────────────────────────
 const tickerItems = [
-  "Envío gratis +$100",
-  "Formulaciones veganas",
-  "Libre de crueldad animal",
-  "Certificado por dermatólogos",
-  "Devolución 30 días",
-  "Empaque reciclable",
+  "Distribuidora Trendy",
+  "Distribuidora Trendy",
+  "Distribuidora Trendy",
+  "Distribuidora Trendy",
 ];
 
 const track = document.getElementById("tickerTrack");
@@ -77,7 +73,6 @@ if (track) {
   });
 }
 
-// ─── TOAST ───────────────────────────────────────────────────────────
 function showToast(msg) {
   const toast = document.getElementById("toast");
   const toastMsg = document.getElementById("toastMsg");
@@ -93,7 +88,6 @@ function formatMoney(n) {
   return `$${Number(n).toLocaleString("es-CO")}`;
 }
 
-// ─── BAG (DRAWER) ────────────────────────────────────────────────────
 const bagBtn = document.getElementById("bagBtn");
 const bag = document.getElementById("bag");
 const bagBackdrop = document.getElementById("bagBackdrop");
@@ -102,7 +96,7 @@ const bagItemsEl = document.getElementById("bagItems");
 const bagTotalEl = document.getElementById("bagTotal");
 const bagCheckout = document.getElementById("bagCheckout");
 
-let bagItems = []; // { id, name, brand, price, qty }
+let bagItems = []; 
 
 function openBag() {
   if (bag) bag.classList.add("open");
