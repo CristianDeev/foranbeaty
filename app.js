@@ -34,7 +34,7 @@ const products = [
   { id: 33, brand: "Foran Beauty", name: "Cat Lips hidratante con color", price: 16000, badge: null, desc: "Hidratación y color en un solo paso.", img: "img/cat_lips.jpeg", swatches:["#C2556A"], palette:["#C2556A","#F6F8FC","#2F6DE0"], rating:5, reviews:0 },
   { id: 34, brand: "Foran Beauty", name: "Delineador negro", price: 20000, badge: null, desc: "Línea precisa y duradera.", img: "img/delineador_negro.jpeg", swatches:["#070B14"], palette:["#070B14","#F6F8FC","#2F6DE0"], rating:5, reviews:0 },
   { id: 35, brand: "Foran Beauty", name: "Pestañina Cat", price: 16000, badge: null, desc: "Volumen y definición al estilo cat.", img: "img/pestañina_cat.jpeg", swatches:["#070B14"], palette:["#070B14","#2F6DE0","#F6F8FC"], rating:5, reviews:0 },
-  { id: 36, brand: "Foran Beauty", name: "Polvos Banana Translúcidos Compactos", price: 13000, badge: null, desc: "Sellado luminoso efecto banana.", img: "img/banana_tanslucido.jpeg", swatches:["#F5E6A3"], palette:["#F5E6A3","#F6F8FC","#2F6DE0"], rating:5, reviews:0 },
+  { id: 36, brand: "Foran Beauty", name: "Polvos Banana Translúcidos Compactos", price: 13000, badge: null, desc: "Sellado luminoso efecto banana.", img: "img/banana.jpeg", swatches:["#F5E6A3"], palette:["#F5E6A3","#F6F8FC","#2F6DE0"], rating:5, reviews:0 },
 ];
 
 // ─── CURSOR ──────────────────────────────────────────────────────────
